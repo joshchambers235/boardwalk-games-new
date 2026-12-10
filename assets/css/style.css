@@ -7,4 +7,16 @@ body {
 
 h1 {
     font-family: "Macondo", cursive;
+    color: brown;
+}
+
+/* Temporary styles for checking the homepage grid */
+.container,
+.row {
+    border: 2px solid black;
+}
+
+.col-12 {
+    border: 2px solid white;
+    background-color: lightgray;
 }
