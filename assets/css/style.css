@@ -10,7 +10,7 @@ h1 {
     color: brown;
 }
 
-/* Temporary styles for checking the homepage grid */
+/* Temporary grid guides, disabled during navbar development.
 .container,
 .row {
     border: 2px solid black;
@@ -20,3 +20,4 @@ h1 {
     border: 2px solid white;
     background-color: lightgray;
 }
+*/
