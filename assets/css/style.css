@@ -3,15 +3,28 @@
 
 :root {
     --primary-color: #3a2620;
+    --highlight-color: #416a8e;
+    --secondary-font: "Macondo", cursive;
 }
 
 body {
     font-family: "Inter", sans-serif;
 }
 
-h1 {
-    font-family: "Macondo", cursive;
-    color: brown;
+h1,
+h2,
+h3 {
+    font-family: var(--secondary-font);
+    color: var(--primary-color);
+    text-transform: uppercase;
+}
+
+.sub-heading-color {
+    color: var(--highlight-color);
+}
+
+.section {
+    margin-block: 2rem;
 }
 
 /* Navbar */
@@ -22,6 +35,11 @@ h1 {
 #navbar .logo {
     width: 30px;
     height: auto;
+}
+
+/* Header */
+#header .lead {
+    font-family: var(--secondary-font);
 }
 
 /* Temporary grid guides, disabled during navbar development.
