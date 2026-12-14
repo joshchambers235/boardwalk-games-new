@@ -98,7 +98,7 @@
                         <span class="visually-hidden">Next</span>
                     </button>
                 </div>
-                <button id="home-carousel-playback" class="btn btn-sm btn-outline-secondary mt-2"
+                <button id="home-carousel-playback" data-carousel-playback class="btn btn-sm btn-outline-secondary mt-2"
                     type="button" aria-controls="home-carousel" hidden>Pause slideshow</button>
             </div>
         </div>
@@ -134,29 +134,8 @@
         integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
         crossorigin="anonymous"></script>
 
-    <!-- Homepage carousel playback -->
-    <script>
-        const homeCarousel = bootstrap.Carousel.getOrCreateInstance('#home-carousel', { pause: false });
-        const playback = document.querySelector('#home-carousel-playback');
-        let playing = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-        function setPlayback() {
-            if (playing) {
-                homeCarousel.cycle();
-            } else {
-                homeCarousel.pause();
-            }
-            playback.textContent = playing ? 'Pause slideshow' : 'Play slideshow';
-        }
-
-        playback.addEventListener('click', () => {
-            playing = !playing;
-            setPlayback();
-        });
-
-        setPlayback();
-        playback.hidden = false;
-    </script>
+    <!-- Carousel playback -->
+    <script src="assets/js/carousel.js"></script>
 
 
     <!-- Font Awesome Kit -->
