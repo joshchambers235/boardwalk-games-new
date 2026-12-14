@@ -16,7 +16,15 @@ h2,
 h3 {
     font-family: var(--secondary-font);
     color: var(--primary-color);
+}
+
+h1,
+h2 {
     text-transform: uppercase;
+}
+
+h2 {
+    margin-bottom: 2rem;
 }
 
 .sub-heading-color {
@@ -42,6 +50,13 @@ h3 {
     font-family: var(--secondary-font);
 }
 
+/* Services */
+#services .card-footer {
+    font-weight: bold;
+    color: var(--highlight-color);
+    background-color: transparent;
+}
+
 /* Temporary grid guides, disabled during navbar development.
 .container,
 .row {
@@ -53,3 +68,28 @@ h3 {
     background-color: lightgray;
 }
 */
+
+/* Service card body spacing at Bootstrap breakpoints */
+@media (min-width: 768px) {
+    #services .card-body {
+        min-height: 191px;
+    }
+}
+
+@media (min-width: 992px) {
+    #services .card-body {
+        min-height: auto;
+    }
+}
+
+@media (min-width: 1200px) {
+    #services .card-body {
+        min-height: 220px;
+    }
+}
+
+@media (min-width: 1400px) {
+    #services .card-body {
+        min-height: 195px;
+    }
+}
